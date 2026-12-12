@@ -1,0 +1,1734 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nomade — Voyages sur mesure et responsables</title>
+    <meta
+      name="description"
+      content="Nomade, agence de voyages sur mesure : destinations, séjours en petits groupes et voyages responsables."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dist/style.css" />
+    <script src="assets/js/theme-init.js"></script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden">
+    <a
+      href="#contenu"
+      class="btn btn-accent sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60"
+      >Aller au contenu</a
+    >
+
+    <header
+      class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur-md dark:border-slate-800 dark:bg-ink/80"
+    >
+      <nav
+        aria-label="Navigation principale"
+        class="container-page flex h-16 items-center justify-between gap-4"
+      >
+        <a
+          href="index.html"
+          class="group flex items-center gap-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sun-400"
+        >
+          <span
+            class="grid size-9 place-items-center rounded-xl bg-brand-700 text-white transition-transform duration-300 group-hover:rotate-12 motion-reduce:transition-none dark:bg-brand-400 dark:text-ink"
+          >
+            <svg
+              class="size-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="m15.5 8.5-2 5-5 2 2-5z" />
+            </svg>
+          </span>
+          <span class="font-display text-xl font-bold tracking-tight text-slate-900 dark:text-white"
+            >Nomade</span
+          >
+        </a>
+
+        <ul class="hidden items-center gap-8 md:flex">
+          <li><a class="nav-link" href="index.html" aria-current="page">Accueil</a></li>
+          <li><a class="nav-link" href="destinations.html">Destinations</a></li>
+          <li><a class="nav-link" href="a-propos.html">À propos</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Activer le thème sombre"
+            class="grid size-10 place-items-center rounded-full text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 active:scale-90 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+          >
+            <svg
+              class="size-5 dark:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="hidden size-5 dark:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+              />
+            </svg>
+          </button>
+          <a href="contact.html" class="btn btn-primary hidden py-2.5 sm:inline-flex">Réserver</a>
+          <button
+            type="button"
+            data-menu-button
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Ouvrir le menu"
+            class="group grid size-10 place-items-center rounded-full text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 md:hidden dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <svg
+              class="size-6 group-aria-expanded:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg
+              class="hidden size-6 group-aria-expanded:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-slate-200 bg-white px-4 pt-2 pb-6 md:hidden dark:border-slate-800 dark:bg-ink"
+      >
+        <ul class="space-y-1">
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="index.html"
+              aria-current="page"
+              >Accueil</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="destinations.html"
+              >Destinations</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="a-propos.html"
+              >À propos</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="contact.html"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary mt-4 w-full">Réserver un voyage</a>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <!-- Hero --------------------------------------------------------- -->
+      <section class="relative overflow-hidden">
+        <div
+          class="pointer-events-none absolute -top-40 -left-40 size-[32rem] rounded-full bg-brand-200/60 blur-3xl dark:bg-brand-900/40"
+          aria-hidden="true"
+        ></div>
+        <div class="relative container-page grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">
+          <div>
+            <p class="badge-brand badge">
+              <svg
+                class="size-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19c8 0 14-6 14-15C10 4 5 9 5 15v4zm0 0 7-7" />
+              </svg>
+              Nouveau : séjours bas-carbone 2027
+            </p>
+            <h1
+              class="mt-6 text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl lg:text-6xl"
+            >
+              Voyagez autrement,
+              <span class="relative whitespace-nowrap text-brand-700 dark:text-brand-300">
+                loin des foules.
+                <svg
+                  class="absolute -bottom-2 left-0 h-3 w-full text-sun-400"
+                  viewBox="0 0 200 12"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M2 9 Q100 -2 198 8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  /></svg
+              ></span>
+            </h1>
+            <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-600 dark:text-slate-400">
+              Nomade conçoit des voyages sur mesure, en petits groupes et à impact réduit. Vous
+              choisissez vos envies, nous nous occupons de tout le reste.
+            </p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="destinations.html" class="btn btn-primary"
+                >Découvrir les destinations
+                <svg
+                  class="size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+              ></a>
+              <a href="contact.html" class="btn btn-secondary">Composer mon voyage</a>
+            </div>
+            <div class="mt-10 flex items-center gap-4">
+              <div class="flex -space-x-3" aria-hidden="true">
+                <span
+                  class="grid size-10 place-items-center rounded-full bg-brand-600 text-xs font-bold text-white ring-4 ring-background dark:ring-ink"
+                  >CR</span
+                >
+                <span
+                  class="grid size-10 place-items-center rounded-full bg-sun-500 text-xs font-bold text-ink ring-4 ring-background dark:ring-ink"
+                  >MB</span
+                >
+                <span
+                  class="grid size-10 place-items-center rounded-full bg-violet-600 text-xs font-bold text-white ring-4 ring-background dark:ring-ink"
+                  >SL</span
+                >
+                <span
+                  class="grid size-10 place-items-center rounded-full bg-slate-800 text-xs font-bold text-white ring-4 ring-background dark:bg-slate-200 dark:text-ink dark:ring-ink"
+                  >+2k</span
+                >
+              </div>
+              <p class="text-sm text-slate-600 dark:text-slate-400">
+                <strong class="text-slate-900 dark:text-white">4,9/5</strong> d’après plus de
+                2&nbsp;000 voyageurs
+              </p>
+            </div>
+          </div>
+
+          <div class="relative mx-auto w-full max-w-lg">
+            <img
+              src="assets/images/hero.svg"
+              alt="Illustration d'un globe terrestre survolé par un avion, symbole du voyage"
+              class="w-full drop-shadow-2xl"
+              width="800"
+              height="800"
+            />
+            <div
+              class="absolute bottom-6 -left-2 flex items-center gap-3 rounded-2xl border border-white/60 bg-white/80 p-4 shadow-xl backdrop-blur-md sm:-left-8 dark:border-slate-700 dark:bg-slate-900/80"
+            >
+              <span
+                class="grid size-11 place-items-center rounded-xl bg-sun-100 text-sun-700 dark:bg-sun-700/30 dark:text-sun-300"
+                ><svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M10.5 13.5 3 11l1.5-2 8 1 4-5c1-1 3-1.5 3.5-1s0 2.5-1 3.5l-5 4 1 8-2 1.5-2.5-7.5-3 3v3L6 21l-1.5-3L2 16.5l1-1.5h3z"
+                  /></svg
+              ></span>
+              <div>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Prochain départ</p>
+                <p class="font-semibold text-slate-900 dark:text-white">Reykjavik · 14 mars</p>
+              </div>
+            </div>
+            <div
+              class="absolute top-6 right-0 rounded-2xl bg-ink px-4 py-3 text-white shadow-xl sm:-right-4 dark:bg-white dark:text-ink"
+            >
+              <p class="text-2xl font-bold">-30&nbsp;%</p>
+              <p class="text-xs opacity-80">d’émissions CO₂</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chiffres clés ------------------------------------------------- -->
+      <section
+        aria-labelledby="chiffres-titre"
+        class="border-y border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950"
+      >
+        <h2 id="chiffres-titre" class="sr-only">Nomade en chiffres</h2>
+        <dl
+          class="container-page grid grid-cols-2 gap-y-8 py-10 md:grid-cols-4 md:divide-x md:divide-slate-200 dark:md:divide-slate-800"
+        >
+          <div class="flex flex-col text-center">
+            <dt class="text-sm text-slate-600 dark:text-slate-400">Destinations</dt>
+            <dd
+              class="order-first font-display text-3xl font-extrabold text-slate-900 sm:text-4xl dark:text-white"
+            >
+              68
+            </dd>
+          </div>
+          <div class="flex flex-col text-center">
+            <dt class="text-sm text-slate-600 dark:text-slate-400">Voyageurs accompagnés</dt>
+            <dd
+              class="order-first font-display text-3xl font-extrabold text-slate-900 sm:text-4xl dark:text-white"
+            >
+              12&nbsp;k
+            </dd>
+          </div>
+          <div class="flex flex-col text-center">
+            <dt class="text-sm text-slate-600 dark:text-slate-400">Guides locaux</dt>
+            <dd
+              class="order-first font-display text-3xl font-extrabold text-slate-900 sm:text-4xl dark:text-white"
+            >
+              240
+            </dd>
+          </div>
+          <div class="flex flex-col text-center">
+            <dt class="text-sm text-slate-600 dark:text-slate-400">Satisfaction</dt>
+            <dd
+              class="order-first font-display text-3xl font-extrabold text-slate-900 sm:text-4xl dark:text-white"
+            >
+              98&nbsp;%
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Destinations à la une ----------------------------------------- -->
+      <section aria-labelledby="une-titre" class="section-y">
+        <div class="container-page">
+          <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p class="eyebrow">Destinations à la une</p>
+              <h2 id="une-titre" class="section-title">Nos voyages préférés du moment</h2>
+            </div>
+            <a href="destinations.html" class="btn btn-secondary self-start md:self-auto"
+              >Voir toutes les destinations
+              <svg
+                class="size-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+            ></a>
+          </div>
+
+          <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article
+              class="group card card-interactive @container relative flex flex-col lg:col-span-2 lg:row-span-2"
+            >
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/islande.svg"
+                  alt="Illustration : aurores boréales vertes et violettes au-dessus de montagnes islandaises"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-sun">Aventure</span>
+                  <span class="badge bg-sun-500 text-ink shadow-md">Coup de cœur</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 2 390&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Islande · Europe
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=islande"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Islande & aurores boréales</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Glaciers, sources chaudes et nuits magiques sous les aurores, en petit groupe.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    8 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,9<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="group card card-interactive @container relative flex flex-col">
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/polynesie.svg"
+                  alt="Illustration : plage de sable blanc, cocotier et lagon turquoise"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-brand">Détente</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 4 290&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Polynésie française · Océanie
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=polynesie"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Lagons de Polynésie</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Bungalows sur pilotis et snorkeling dans les lagons.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    10 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,8<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="group card card-interactive @container relative flex flex-col">
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/tokyo.svg"
+                  alt="Illustration : silhouette de gratte-ciel de Tokyo au crépuscule"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-neutral">Culture</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 2 890&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Japon · Asie
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=tokyo"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Tokyo & Kyoto</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Néons, temples et ryokans, entre tradition et modernité.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    11 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,9<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="group card card-interactive @container relative flex flex-col">
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/maroc.svg"
+                  alt="Illustration : dunes orangées du désert marocain sous un grand soleil"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-neutral">Culture</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 1 190&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Maroc · Afrique
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=maroc"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Désert du Sud marocain</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Bivouac sous les étoiles et kasbahs millénaires.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    7 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,7<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="group card card-interactive @container relative flex flex-col">
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/patagonie.svg"
+                  alt="Illustration : sommets enneigés de Patagonie au-dessus d'une vallée verte"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-sun">Aventure</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 3 490&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Argentine & Chili · Amérique
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=patagonie"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Grande traversée de Patagonie</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Randonnées au pied du Fitz Roy et des Torres del Paine.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    12 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,8<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="group card card-interactive @container relative flex flex-col">
+              <figure
+                class="relative aspect-[4/3] overflow-hidden @xl:aspect-auto @xl:min-h-80 @xl:grow"
+              >
+                <img
+                  src="assets/images/kenya.svg"
+                  alt="Illustration : savane kényane et acacias au coucher du soleil"
+                  class="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                  loading="lazy"
+                />
+                <div
+                  class="absolute inset-0 bg-linear-to-t from-slate-950/50 via-transparent to-transparent"
+                  aria-hidden="true"
+                ></div>
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="badge badge-brand">Nature</span>
+                </div>
+                <p
+                  class="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-slate-900 backdrop-blur-sm dark:bg-slate-900/85 dark:text-white"
+                >
+                  dès 3 690&nbsp;€
+                </p>
+              </figure>
+              <div class="flex flex-col gap-3 p-6 @xl:p-8">
+                <p class="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  Kenya · Afrique
+                </p>
+                <h3
+                  class="text-xl font-bold transition-colors group-hover:text-brand-700 @xl:text-3xl dark:group-hover:text-brand-300"
+                >
+                  <a
+                    href="contact.html?destination=kenya"
+                    class="after:absolute after:inset-0 after:content-[''] focus-visible:outline-none"
+                    >Safari au Kenya</a
+                  >
+                </h3>
+                <p class="text-slate-600 @xl:text-lg dark:text-slate-400">
+                  Masai Mara et lodges écoresponsables.
+                </p>
+                <div
+                  class="mt-auto flex items-center justify-between border-t border-slate-100 pt-4 text-sm dark:border-slate-800"
+                >
+                  <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-400"
+                    ><svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect x="3" y="5" width="18" height="16" rx="2" />
+                      <path d="M3 10h18M8 3v4m8-4v4" />
+                    </svg>
+                    9 jours</span
+                  >
+                  <span
+                    class="inline-flex items-center gap-1 font-semibold text-slate-900 dark:text-white"
+                    ><svg
+                      class="size-4 fill-sun-400 text-sun-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                      />
+                    </svg>
+                    4,9<span class="sr-only"> sur 5</span></span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pourquoi Nomade ----------------------------------------------- -->
+      <section aria-labelledby="pourquoi-titre" class="bg-white section-y dark:bg-slate-950">
+        <div class="container-page">
+          <div class="mx-auto max-w-2xl text-center">
+            <p class="eyebrow">Pourquoi Nomade ?</p>
+            <h2 id="pourquoi-titre" class="section-title">Le voyage comme on l’aime</h2>
+            <p class="section-lead mx-auto">
+              Depuis 2012, nous construisons des séjours qui ont du sens, pour vous comme pour les
+              territoires visités.
+            </p>
+          </div>
+          <ul class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <li
+              class="group rounded-(--radius-card) border border-slate-200 bg-white p-6 transition duration-300 hover:border-brand-300 hover:shadow-card motion-reduce:transition-none dark:border-slate-800 dark:bg-slate-900 dark:hover:border-brand-700"
+            >
+              <span
+                class="grid size-12 place-items-center rounded-2xl bg-brand-50 text-brand-700 transition-colors group-hover:bg-brand-700 group-hover:text-white dark:bg-brand-900/50 dark:text-brand-300 dark:group-hover:bg-brand-400 dark:group-hover:text-ink"
+              >
+                <svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19c8 0 14-6 14-15C10 4 5 9 5 15v4zm0 0 7-7" />
+                </svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Voyages responsables</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                Hébergements locaux, transports bas-carbone et compensation intégrée à chaque
+                séjour.
+              </p>
+            </li>
+            <li
+              class="group rounded-(--radius-card) border border-slate-200 bg-white p-6 transition duration-300 hover:border-brand-300 hover:shadow-card motion-reduce:transition-none dark:border-slate-800 dark:bg-slate-900 dark:hover:border-brand-700"
+            >
+              <span
+                class="grid size-12 place-items-center rounded-2xl bg-brand-50 text-brand-700 transition-colors group-hover:bg-brand-700 group-hover:text-white dark:bg-brand-900/50 dark:text-brand-300 dark:group-hover:bg-brand-400 dark:group-hover:text-ink"
+              >
+                <svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="9" cy="8" r="3.5" />
+                  <path d="M2.5 20a6.5 6.5 0 0 1 13 0" />
+                  <path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6" />
+                </svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Petits groupes</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                12 voyageurs maximum pour des rencontres authentiques et un impact limité.
+              </p>
+            </li>
+            <li
+              class="group rounded-(--radius-card) border border-slate-200 bg-white p-6 transition duration-300 hover:border-brand-300 hover:shadow-card motion-reduce:transition-none dark:border-slate-800 dark:bg-slate-900 dark:hover:border-brand-700"
+            >
+              <span
+                class="grid size-12 place-items-center rounded-2xl bg-brand-50 text-brand-700 transition-colors group-hover:bg-brand-700 group-hover:text-white dark:bg-brand-900/50 dark:text-brand-300 dark:group-hover:bg-brand-400 dark:group-hover:text-ink"
+              >
+                <svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Assistance 24h/24</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                Une équipe joignable jour et nuit, partout dans le monde, pendant votre voyage.
+              </p>
+            </li>
+            <li
+              class="group rounded-(--radius-card) border border-slate-200 bg-white p-6 transition duration-300 hover:border-brand-300 hover:shadow-card motion-reduce:transition-none dark:border-slate-800 dark:bg-slate-900 dark:hover:border-brand-700"
+            >
+              <span
+                class="grid size-12 place-items-center rounded-2xl bg-brand-50 text-brand-700 transition-colors group-hover:bg-brand-700 group-hover:text-white dark:bg-brand-900/50 dark:text-brand-300 dark:group-hover:bg-brand-400 dark:group-hover:text-ink"
+              >
+                <svg
+                  class="size-6"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="m15.5 8.5-2 5-5 2 2-5z" />
+                </svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">100 % sur mesure</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                Chaque itinéraire est construit avec vous, à partir de vos envies et de votre
+                rythme.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Comment ça marche --------------------------------------------- -->
+      <section aria-labelledby="etapes-titre" class="section-y">
+        <div class="container-page">
+          <p class="eyebrow">Comment ça marche</p>
+          <h2 id="etapes-titre" class="section-title">Votre voyage en trois étapes</h2>
+          <ol
+            class="relative mt-14 grid gap-10 before:absolute before:top-6 before:bottom-6 before:left-6 before:w-0.5 before:bg-slate-200 before:content-[''] md:grid-cols-3 md:before:top-6 md:before:right-[16%] md:before:bottom-auto md:before:left-6 md:before:h-0.5 md:before:w-auto dark:before:bg-slate-800"
+          >
+            <li class="relative flex gap-5 md:flex-col">
+              <span
+                class="relative z-10 grid size-12 shrink-0 place-items-center rounded-full bg-brand-700 font-display text-lg font-bold text-white ring-8 ring-background dark:bg-brand-400 dark:text-ink dark:ring-ink"
+                >1</span
+              >
+              <div>
+                <h3 class="text-lg font-bold">Parlez-nous de vos envies</h3>
+                <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                  Remplissez notre formulaire ou appelez un conseiller : destination, dates, budget,
+                  style de voyage.
+                </p>
+              </div>
+            </li>
+            <li class="relative flex gap-5 md:flex-col">
+              <span
+                class="relative z-10 grid size-12 shrink-0 place-items-center rounded-full bg-brand-700 font-display text-lg font-bold text-white ring-8 ring-background dark:bg-brand-400 dark:text-ink dark:ring-ink"
+                >2</span
+              >
+              <div>
+                <h3 class="text-lg font-bold">Recevez votre itinéraire</h3>
+                <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                  Sous 48 h, un carnet de voyage détaillé et un devis transparent, modifiables à
+                  volonté.
+                </p>
+              </div>
+            </li>
+            <li class="relative flex gap-5 md:flex-col">
+              <span
+                class="relative z-10 grid size-12 shrink-0 place-items-center rounded-full bg-brand-700 font-display text-lg font-bold text-white ring-8 ring-background dark:bg-brand-400 dark:text-ink dark:ring-ink"
+                >3</span
+              >
+              <div>
+                <h3 class="text-lg font-bold">Partez l’esprit léger</h3>
+                <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">
+                  Billets, transferts et hébergements sont réservés. Il ne reste qu’à boucler la
+                  valise.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Témoignages --------------------------------------------------- -->
+      <section aria-labelledby="avis-titre" class="bg-white section-y dark:bg-slate-950">
+        <div class="container-page">
+          <p class="eyebrow">Ils sont partis avec nous</p>
+          <h2 id="avis-titre" class="section-title">Ce que disent nos voyageurs</h2>
+          <div class="mt-12 grid gap-6 lg:grid-cols-3">
+            <figure class="card flex flex-col p-8">
+              <div class="flex gap-1 text-sun-400" aria-label="Note : 5 sur 5" role="img">
+                <svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  />
+                </svg>
+              </div>
+              <blockquote
+                class="mt-5 grow text-lg leading-relaxed text-slate-700 dark:text-slate-300"
+              >
+                <p>
+                  « Un voyage parfaitement organisé, avec juste ce qu’il faut de liberté. Voir les
+                  aurores avec un guide passionné : inoubliable. »
+                </p>
+              </blockquote>
+              <figcaption class="mt-6 flex items-center gap-3">
+                <span
+                  class="grid size-11 place-items-center rounded-full bg-linear-to-br from-brand-400 to-brand-700 text-sm font-bold text-white"
+                  aria-hidden="true"
+                  >CR</span
+                >
+                <span>
+                  <span class="block font-semibold text-slate-900 dark:text-white">Camille R.</span>
+                  <span class="block text-sm text-slate-500 dark:text-slate-400"
+                    >Islande, février 2026</span
+                  >
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="card flex flex-col p-8">
+              <div class="flex gap-1 text-sun-400" aria-label="Note : 5 sur 5" role="img">
+                <svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  />
+                </svg>
+              </div>
+              <blockquote
+                class="mt-5 grow text-lg leading-relaxed text-slate-700 dark:text-slate-300"
+              >
+                <p>
+                  « Le carnet de voyage était d’une précision folle. On a découvert des quartiers de
+                  Kyoto qu’on n’aurait jamais trouvés seuls. »
+                </p>
+              </blockquote>
+              <figcaption class="mt-6 flex items-center gap-3">
+                <span
+                  class="grid size-11 place-items-center rounded-full bg-linear-to-br from-sun-400 to-sun-600 text-sm font-bold text-white"
+                  aria-hidden="true"
+                  >MB</span
+                >
+                <span>
+                  <span class="block font-semibold text-slate-900 dark:text-white">Mehdi B.</span>
+                  <span class="block text-sm text-slate-500 dark:text-slate-400"
+                    >Japon, avril 2026</span
+                  >
+                </span>
+              </figcaption>
+            </figure>
+            <figure class="card flex flex-col p-8">
+              <div class="flex gap-1 text-sun-400" aria-label="Note : 5 sur 5" role="img">
+                <svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  /></svg
+                ><svg
+                  class="size-5 fill-current"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+                  />
+                </svg>
+              </div>
+              <blockquote
+                class="mt-5 grow text-lg leading-relaxed text-slate-700 dark:text-slate-300"
+              >
+                <p>
+                  « Des lodges magnifiques et respectueux des communautés locales. L’équipe a
+                  répondu à toutes nos questions, même à 3 h du matin ! »
+                </p>
+              </blockquote>
+              <figcaption class="mt-6 flex items-center gap-3">
+                <span
+                  class="grid size-11 place-items-center rounded-full bg-linear-to-br from-violet-400 to-violet-700 text-sm font-bold text-white"
+                  aria-hidden="true"
+                  >SL</span
+                >
+                <span>
+                  <span class="block font-semibold text-slate-900 dark:text-white">Sofia L.</span>
+                  <span class="block text-sm text-slate-500 dark:text-slate-400"
+                    >Kenya, août 2026</span
+                  >
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter ---------------------------------------------------- -->
+      <section aria-labelledby="newsletter-titre" class="section-y">
+        <div class="container-page">
+          <div
+            class="relative overflow-hidden rounded-[2rem] bg-linear-to-br from-brand-800 to-brand-950 px-6 py-14 text-white sm:px-12 lg:px-16"
+          >
+            <div
+              class="pointer-events-none absolute -right-16 -bottom-24 size-80 rounded-full bg-sun-500/30 blur-3xl"
+              aria-hidden="true"
+            ></div>
+            <div class="relative grid gap-10 lg:grid-cols-2 lg:items-center">
+              <div>
+                <h2 id="newsletter-titre" class="text-3xl font-bold text-white sm:text-4xl">
+                  Envie d’ailleurs dans votre boîte mail ?
+                </h2>
+                <p class="mt-4 text-lg text-brand-100">
+                  Une lettre par mois : idées de voyage, offres en avant-première et conseils de nos
+                  guides.
+                </p>
+              </div>
+
+              <form data-validate novalidate class="space-y-4" aria-labelledby="newsletter-titre">
+                <div data-field>
+                  <label for="nl-email" class="mb-2 block text-sm font-semibold text-white"
+                    >Adresse e-mail</label
+                  >
+                  <div class="flex flex-col gap-3 sm:flex-row">
+                    <input
+                      id="nl-email"
+                      name="email"
+                      type="email"
+                      required
+                      autocomplete="email"
+                      placeholder="prenom@exemple.fr"
+                      aria-describedby="nl-email-error"
+                      class="field grow dark:bg-slate-950"
+                    />
+                    <button type="submit" class="btn btn-accent shrink-0">S’inscrire</button>
+                  </div>
+                  <p
+                    id="nl-email-error"
+                    data-error
+                    class="mt-2 hidden text-sm font-medium text-sun-300"
+                    aria-live="polite"
+                  ></p>
+                </div>
+
+                <div data-field>
+                  <label class="flex cursor-pointer items-start gap-3">
+                    <input
+                      type="checkbox"
+                      name="rgpd"
+                      required
+                      class="peer sr-only"
+                      aria-describedby="nl-rgpd-error"
+                    />
+                    <span
+                      class="mt-0.5 grid size-5 shrink-0 place-items-center rounded-md border-2 border-brand-200 text-transparent transition-colors peer-checked:border-sun-400 peer-checked:bg-sun-400 peer-checked:text-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sun-300"
+                    >
+                      <svg
+                        class="size-3.5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="m5 12 5 5L20 7" />
+                      </svg>
+                    </span>
+                    <span class="text-sm text-brand-100 peer-checked:text-white"
+                      >J’accepte de recevoir la newsletter et je peux me désinscrire à tout
+                      moment.</span
+                    >
+                  </label>
+                  <p
+                    id="nl-rgpd-error"
+                    data-error
+                    class="mt-2 hidden text-sm font-medium text-sun-300"
+                    aria-live="polite"
+                  ></p>
+                </div>
+
+                <p
+                  data-form-success
+                  tabindex="-1"
+                  role="status"
+                  class="hidden rounded-xl bg-white/10 px-4 py-3 text-sm font-medium text-white"
+                >
+                  ✓ Merci ! Votre inscription est bien prise en compte.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink text-slate-300 dark:border-t dark:border-slate-800 dark:bg-slate-950">
+      <div class="container-page grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+        <div>
+          <p class="flex items-center gap-2">
+            <span class="grid size-9 place-items-center rounded-xl bg-brand-400 text-ink"
+              ><svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="m15.5 8.5-2 5-5 2 2-5z" /></svg
+            ></span>
+            <span class="font-display text-xl font-bold text-white">Nomade</span>
+          </p>
+          <p class="mt-4 max-w-xs leading-relaxed text-slate-400">
+            Agence de voyages sur mesure depuis 2012. Des séjours responsables, pensés avec vous,
+            partout dans le monde.
+          </p>
+          <ul class="mt-6 flex gap-3">
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur Instagram</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M17.5 6.5h.01" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur YouTube</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4" />
+                  <path d="m10 9 5 3-5 3z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur LinkedIn</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 10v7M8 7h.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <nav aria-label="Liens du pied de page">
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Navigation</h2>
+          <ul class="mt-4 space-y-3">
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="index.html"
+                >Accueil</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="destinations.html"
+                >Destinations</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="a-propos.html"
+                >À propos</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Agence</h2>
+          <address class="mt-4 space-y-3 not-italic">
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" /></svg
+              ><span>12 quai des Voyageurs<br />33000 Bordeaux</span>
+            </p>
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+                /></svg
+              ><a
+                class="rounded hover:text-white focus-visible:outline-2 focus-visible:outline-sun-400"
+                href="tel:+33500000000"
+                >05 00 00 00 00</a
+              >
+            </p>
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" /></svg
+              ><a
+                class="rounded break-all hover:text-white focus-visible:outline-2 focus-visible:outline-sun-400"
+                href="mailto:bonjour@nomade.example"
+                >bonjour@nomade.example</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <div>
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Affichage</h2>
+          <p class="mt-4 text-sm text-slate-400">
+            Le thème suit votre système, sauf si vous en choisissez un avec le bouton du menu.
+          </p>
+          <button
+            type="button"
+            data-theme-system
+            class="mt-4 inline-flex items-center gap-2 rounded-full border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition-colors hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <path d="M8 20h8m-4-4v4" />
+            </svg>
+            Suivre le système
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800">
+        <div
+          class="container-page flex flex-col gap-2 py-6 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p>&copy; <span data-year>2026</span> Nomade — Template Tailwind CSS v4.</p>
+          <p>Projet réalisé par N. Chantin, Y. El Seddik et D. Ouazib.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      class="fixed right-6 bottom-6 z-40 grid size-12 place-items-center rounded-full bg-sun-500 text-ink shadow-xl shadow-sun-500/30 transition hover:-translate-y-1 hover:bg-sun-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-600 active:scale-90 motion-reduce:transition-none"
+    >
+      <span class="sr-only">Retour en haut de page</span>
+      <svg
+        class="size-5"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5m-6 6 6-6 6 6" />
+      </svg>
+    </a>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/form.js" defer></script>
+  </body>
+</html>

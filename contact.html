@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & réservation — Nomade</title>
+    <meta
+      name="description"
+      content="Demandez un devis gratuit pour votre voyage sur mesure avec Nomade."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dist/style.css" />
+    <script src="assets/js/theme-init.js"></script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden">
+    <a
+      href="#contenu"
+      class="btn btn-accent sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60"
+      >Aller au contenu</a
+    >
+
+    <header
+      class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur-md dark:border-slate-800 dark:bg-ink/80"
+    >
+      <nav
+        aria-label="Navigation principale"
+        class="container-page flex h-16 items-center justify-between gap-4"
+      >
+        <a
+          href="index.html"
+          class="group flex items-center gap-2 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sun-400"
+        >
+          <span
+            class="grid size-9 place-items-center rounded-xl bg-brand-700 text-white transition-transform duration-300 group-hover:rotate-12 motion-reduce:transition-none dark:bg-brand-400 dark:text-ink"
+          >
+            <svg
+              class="size-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="9" />
+              <path d="m15.5 8.5-2 5-5 2 2-5z" />
+            </svg>
+          </span>
+          <span class="font-display text-xl font-bold tracking-tight text-slate-900 dark:text-white"
+            >Nomade</span
+          >
+        </a>
+
+        <ul class="hidden items-center gap-8 md:flex">
+          <li><a class="nav-link" href="index.html">Accueil</a></li>
+          <li><a class="nav-link" href="destinations.html">Destinations</a></li>
+          <li><a class="nav-link" href="a-propos.html">À propos</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+
+        <div class="flex items-center gap-2">
+          <button
+            type="button"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Activer le thème sombre"
+            class="grid size-10 place-items-center rounded-full text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 active:scale-90 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+          >
+            <svg
+              class="size-5 dark:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg
+              class="hidden size-5 dark:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+              />
+            </svg>
+          </button>
+          <a href="contact.html" class="btn btn-primary hidden py-2.5 sm:inline-flex">Réserver</a>
+          <button
+            type="button"
+            data-menu-button
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Ouvrir le menu"
+            class="group grid size-10 place-items-center rounded-full text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 md:hidden dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            <svg
+              class="size-6 group-aria-expanded:hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg
+              class="hidden size-6 group-aria-expanded:block"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-slate-200 bg-white px-4 pt-2 pb-6 md:hidden dark:border-slate-800 dark:bg-ink"
+      >
+        <ul class="space-y-1">
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="index.html"
+              >Accueil</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="destinations.html"
+              >Destinations</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="a-propos.html"
+              >À propos</a
+            >
+          </li>
+          <li>
+            <a
+              class="block rounded-xl px-4 py-3 font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-sun-400 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-800 dark:text-slate-200 dark:hover:bg-slate-800 dark:aria-[current=page]:bg-brand-900/50 dark:aria-[current=page]:text-brand-200"
+              href="contact.html"
+              aria-current="page"
+              >Contact</a
+            >
+          </li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary mt-4 w-full">Réserver un voyage</a>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section
+        class="relative overflow-hidden border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950"
+      >
+        <div
+          class="pointer-events-none absolute -top-24 -right-24 size-96 rounded-full bg-brand-200/50 blur-3xl dark:bg-brand-900/40"
+          aria-hidden="true"
+        ></div>
+        <div class="relative container-page py-16 lg:py-20">
+          <nav aria-label="Fil d'Ariane">
+            <ol class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+              <li>
+                <a
+                  href="index.html"
+                  class="rounded hover:text-brand-700 hover:underline focus-visible:outline-2 focus-visible:outline-sun-400 dark:hover:text-brand-300"
+                  >Accueil</a
+                >
+              </li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page" class="font-medium text-slate-900 dark:text-white">
+                Contact
+              </li>
+            </ol>
+          </nav>
+          <p class="eyebrow mt-8">Contact & réservation</p>
+          <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
+            Composons ensemble votre prochain voyage
+          </h1>
+          <p class="section-lead">
+            Décrivez-nous votre projet : un conseiller vous répond sous 48 h avec un itinéraire
+            personnalisé et un devis gratuit.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-y">
+        <div class="container-page grid gap-12 lg:grid-cols-[1fr_2fr]">
+          <aside aria-labelledby="coord-titre" class="space-y-8">
+            <div class="card p-8">
+              <h2 id="coord-titre" class="text-xl font-bold">Nous joindre</h2>
+              <dl class="mt-6 space-y-6">
+                <div class="flex gap-4">
+                  <dt>
+                    <span
+                      class="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-700 dark:bg-brand-900/50 dark:text-brand-300"
+                      ><svg
+                        class="size-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                        <circle cx="12" cy="10" r="2.5" /></svg></span
+                    ><span class="sr-only">Agence</span>
+                  </dt>
+                  <dd>
+                    <span
+                      class="block font-semibold text-slate-900 dark:text-white"
+                      aria-hidden="true"
+                      >Agence</span
+                    ><span class="text-slate-600 dark:text-slate-400"
+                      >12 quai des Voyageurs<br />33000 Bordeaux</span
+                    >
+                  </dd>
+                </div>
+                <div class="flex gap-4">
+                  <dt>
+                    <span
+                      class="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-700 dark:bg-brand-900/50 dark:text-brand-300"
+                      ><svg
+                        class="size-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+                        /></svg></span
+                    ><span class="sr-only">Téléphone</span>
+                  </dt>
+                  <dd>
+                    <span
+                      class="block font-semibold text-slate-900 dark:text-white"
+                      aria-hidden="true"
+                      >Téléphone</span
+                    ><span class="text-slate-600 dark:text-slate-400"
+                      ><a
+                        href="tel:+33500000000"
+                        class="rounded hover:text-brand-700 hover:underline focus-visible:outline-2 focus-visible:outline-sun-400 dark:hover:text-brand-300"
+                        >05 00 00 00 00</a
+                      ></span
+                    >
+                  </dd>
+                </div>
+                <div class="flex gap-4">
+                  <dt>
+                    <span
+                      class="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-700 dark:bg-brand-900/50 dark:text-brand-300"
+                      ><svg
+                        class="size-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="m3 7 9 6 9-6" /></svg></span
+                    ><span class="sr-only">E-mail</span>
+                  </dt>
+                  <dd>
+                    <span
+                      class="block font-semibold text-slate-900 dark:text-white"
+                      aria-hidden="true"
+                      >E-mail</span
+                    ><span class="text-slate-600 dark:text-slate-400"
+                      ><a
+                        href="mailto:bonjour@nomade.example"
+                        class="rounded break-all hover:text-brand-700 hover:underline focus-visible:outline-2 focus-visible:outline-sun-400 dark:hover:text-brand-300"
+                        >bonjour@nomade.example</a
+                      ></span
+                    >
+                  </dd>
+                </div>
+                <div class="flex gap-4">
+                  <dt>
+                    <span
+                      class="grid size-11 place-items-center rounded-xl bg-brand-50 text-brand-700 dark:bg-brand-900/50 dark:text-brand-300"
+                      ><svg
+                        class="size-5"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M12 7v5l3 2" /></svg></span
+                    ><span class="sr-only">Horaires</span>
+                  </dt>
+                  <dd>
+                    <span
+                      class="block font-semibold text-slate-900 dark:text-white"
+                      aria-hidden="true"
+                      >Horaires</span
+                    ><span class="text-slate-600 dark:text-slate-400"
+                      >Lun – ven : 9 h – 19 h<br />Sam : 10 h – 17 h</span
+                    >
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <div
+              class="rounded-(--radius-card) bg-linear-to-br from-sun-400 to-sun-600 p-8 text-ink"
+            >
+              <p class="text-lg font-bold">Besoin d’un conseil rapide ?</p>
+              <p class="mt-2">
+                Nos conseillers vous rappellent gratuitement en moins de 2 heures ouvrées.
+              </p>
+              <a href="tel:+33500000000" class="btn mt-6 bg-ink text-white hover:bg-slate-800"
+                ><svg
+                  class="size-4"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+                  />
+                </svg>
+                Être rappelé</a
+              >
+            </div>
+          </aside>
+
+          <div class="card p-6 sm:p-10">
+            <h2 class="text-2xl font-bold">Demande de devis</h2>
+            <p class="mt-2 text-slate-600 dark:text-slate-400">
+              Les champs marqués d’un <span class="text-red-700 dark:text-red-300">*</span> sont
+              obligatoires.
+            </p>
+
+            <form id="booking-form" data-validate novalidate class="mt-8 space-y-10">
+              <!-- Bandeau d'erreur global -->
+              <div
+                data-form-error
+                role="alert"
+                class="hidden rounded-xl border border-red-300 bg-red-50 p-4 text-red-800 dark:border-red-800 dark:bg-red-950/50 dark:text-red-200"
+              >
+                <p class="flex items-center gap-2 font-semibold">
+                  <svg
+                    class="size-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v6m0 4h.01" />
+                  </svg>
+                  <span data-error-count>Le formulaire contient des erreurs.</span>
+                </p>
+                <p class="mt-1 text-sm">
+                  Corrigez les champs signalés en rouge puis validez à nouveau.
+                </p>
+              </div>
+
+              <!-- Bandeau de succès -->
+              <div
+                data-form-success
+                role="status"
+                tabindex="-1"
+                class="hidden rounded-xl border border-brand-300 bg-brand-50 p-4 text-brand-900 focus:outline-none dark:border-brand-700 dark:bg-brand-950 dark:text-brand-100"
+              >
+                <p class="flex items-center gap-2 font-semibold">
+                  <svg
+                    class="size-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5L20 7" />
+                  </svg>
+                  Merci, votre demande a bien été envoyée !
+                </p>
+                <p class="mt-1 text-sm">
+                  Un conseiller vous recontacte sous 48 h. Un récapitulatif vous a été envoyé par
+                  e-mail.
+                </p>
+              </div>
+
+              <fieldset class="space-y-6">
+                <legend
+                  class="mb-6 flex items-center gap-3 text-lg font-bold text-slate-900 dark:text-white"
+                >
+                  <span
+                    class="grid size-8 place-items-center rounded-full bg-brand-700 text-sm text-white dark:bg-brand-400 dark:text-ink"
+                    >1</span
+                  >
+                  Vos coordonnées
+                </legend>
+                <div class="grid gap-6 sm:grid-cols-2">
+                  <div data-field>
+                    <label for="prenom" class="field-label"
+                      >Prénom
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="prenom"
+                      name="prenom"
+                      type="text"
+                      required
+                      autocomplete="given-name"
+                      placeholder="Camille"
+                      minlength="2"
+                      aria-describedby="prenom-error"
+                      class="field"
+                    />
+                    <p
+                      id="prenom-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                  <div data-field>
+                    <label for="nom" class="field-label"
+                      >Nom
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="nom"
+                      name="nom"
+                      type="text"
+                      required
+                      autocomplete="family-name"
+                      placeholder="Durand"
+                      minlength="2"
+                      aria-describedby="nom-error"
+                      class="field"
+                    />
+                    <p id="nom-error" data-error class="field-error hidden" aria-live="polite"></p>
+                  </div>
+                  <div data-field>
+                    <label for="email" class="field-label"
+                      >Adresse e-mail
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      autocomplete="email"
+                      placeholder="camille@exemple.fr"
+                      aria-describedby="email-error"
+                      class="field"
+                    />
+                    <p
+                      id="email-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                  <div data-field>
+                    <label for="telephone" class="field-label"
+                      >Téléphone
+                      <span class="font-normal text-slate-500 dark:text-slate-400"
+                        >(facultatif)</span
+                      ></label
+                    >
+                    <input
+                      id="telephone"
+                      name="telephone"
+                      type="tel"
+                      autocomplete="tel"
+                      placeholder="06 12 34 56 78"
+                      pattern="^(\+33|0)[1-9]([\s.\-]?[0-9]{2}){4}$"
+                      data-msg-pattern="Format attendu : 06 12 34 56 78 ou +33 6 12 34 56 78."
+                      aria-describedby="telephone-error telephone-hint"
+                      class="field"
+                    />
+                    <p id="telephone-hint" class="field-hint">Pour être rappelé plus rapidement.</p>
+                    <p
+                      id="telephone-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="space-y-6">
+                <legend
+                  class="mb-6 flex items-center gap-3 text-lg font-bold text-slate-900 dark:text-white"
+                >
+                  <span
+                    class="grid size-8 place-items-center rounded-full bg-brand-700 text-sm text-white dark:bg-brand-400 dark:text-ink"
+                    >2</span
+                  >
+                  Votre voyage
+                </legend>
+
+                <div data-field>
+                  <label for="destination" class="field-label"
+                    >Destination
+                    <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label
+                  >
+                  <select
+                    id="destination"
+                    name="destination"
+                    required
+                    aria-describedby="destination-error"
+                    class="field"
+                    data-msg-required="Choisissez une destination."
+                  >
+                    <option value="">— Choisir une destination —</option>
+                    <option value="islande">Islande & aurores boréales — dès 2 390 €</option>
+                    <option value="polynesie">Lagons de Polynésie — dès 4 290 €</option>
+                    <option value="tokyo">Tokyo & Kyoto — dès 2 890 €</option>
+                    <option value="maroc">Désert du Sud marocain — dès 1 190 €</option>
+                    <option value="patagonie">Grande traversée de Patagonie — dès 3 490 €</option>
+                    <option value="kenya">Safari au Kenya — dès 3 690 €</option>
+                    <option value="canada">Rocheuses canadiennes — dès 3 150 €</option>
+                    <option value="italie">Lacs italiens — dès 1 450 €</option>
+                    <option value="autre">Autre / je ne sais pas encore</option>
+                  </select>
+                  <p
+                    id="destination-error"
+                    data-error
+                    class="field-error hidden"
+                    aria-live="polite"
+                  ></p>
+                </div>
+
+                <div class="grid gap-6 sm:grid-cols-3">
+                  <div data-field>
+                    <label for="depart" class="field-label"
+                      >Départ
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="depart"
+                      name="depart"
+                      type="date"
+                      required
+                      aria-describedby="depart-error"
+                      class="field"
+                    />
+                    <p
+                      id="depart-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                  <div data-field>
+                    <label for="retour" class="field-label"
+                      >Retour
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="retour"
+                      name="retour"
+                      type="date"
+                      required
+                      aria-describedby="retour-error"
+                      class="field"
+                    />
+                    <p
+                      id="retour-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                  <div data-field>
+                    <label for="voyageurs" class="field-label"
+                      >Voyageurs
+                      <span class="text-red-700 dark:text-red-300" aria-hidden="true"
+                        >*</span
+                      ></label
+                    >
+                    <input
+                      id="voyageurs"
+                      name="voyageurs"
+                      type="number"
+                      required
+                      min="1"
+                      max="12"
+                      value="2"
+                      inputmode="numeric"
+                      aria-describedby="voyageurs-error voyageurs-hint"
+                      class="field"
+                    />
+                    <p id="voyageurs-hint" class="field-hint">12 maximum.</p>
+                    <p
+                      id="voyageurs-error"
+                      data-error
+                      class="field-error hidden"
+                      aria-live="polite"
+                    ></p>
+                  </div>
+                </div>
+
+                <fieldset data-field>
+                  <legend class="field-label">
+                    Budget par personne
+                    <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span>
+                  </legend>
+                  <div class="grid gap-3 sm:grid-cols-3">
+                    <label
+                      class="relative flex cursor-pointer flex-col rounded-xl border border-slate-300 p-4 transition-colors hover:border-brand-600 has-checked:border-brand-700 has-checked:bg-brand-50 has-checked:ring-2 has-checked:ring-brand-700 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-sun-400 dark:border-slate-700 dark:has-checked:border-brand-400 dark:has-checked:bg-brand-900/40 dark:has-checked:ring-brand-400"
+                    >
+                      <input
+                        type="radio"
+                        name="budget"
+                        value="eco"
+                        required
+                        class="sr-only"
+                        aria-describedby="budget-error"
+                      />
+                      <span class="font-semibold text-slate-900 dark:text-white">Malin</span>
+                      <span class="text-sm text-slate-600 dark:text-slate-400">< 2 000 €</span>
+                    </label>
+                    <label
+                      class="relative flex cursor-pointer flex-col rounded-xl border border-slate-300 p-4 transition-colors hover:border-brand-600 has-checked:border-brand-700 has-checked:bg-brand-50 has-checked:ring-2 has-checked:ring-brand-700 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-sun-400 dark:border-slate-700 dark:has-checked:border-brand-400 dark:has-checked:bg-brand-900/40 dark:has-checked:ring-brand-400"
+                    >
+                      <input
+                        type="radio"
+                        name="budget"
+                        value="confort"
+                        required
+                        class="sr-only"
+                        aria-describedby="budget-error"
+                      />
+                      <span class="font-semibold text-slate-900 dark:text-white">Confort</span>
+                      <span class="text-sm text-slate-600 dark:text-slate-400"
+                        >2 000 – 4 000 €</span
+                      >
+                    </label>
+                    <label
+                      class="relative flex cursor-pointer flex-col rounded-xl border border-slate-300 p-4 transition-colors hover:border-brand-600 has-checked:border-brand-700 has-checked:bg-brand-50 has-checked:ring-2 has-checked:ring-brand-700 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-sun-400 dark:border-slate-700 dark:has-checked:border-brand-400 dark:has-checked:bg-brand-900/40 dark:has-checked:ring-brand-400"
+                    >
+                      <input
+                        type="radio"
+                        name="budget"
+                        value="premium"
+                        required
+                        class="sr-only"
+                        aria-describedby="budget-error"
+                      />
+                      <span class="font-semibold text-slate-900 dark:text-white">Premium</span>
+                      <span class="text-sm text-slate-600 dark:text-slate-400">> 4 000 €</span>
+                    </label>
+                  </div>
+                  <p id="budget-error" data-error class="field-error hidden" aria-live="polite"></p>
+                </fieldset>
+
+                <fieldset>
+                  <legend class="field-label">
+                    Centres d’intérêt
+                    <span class="font-normal text-slate-500 dark:text-slate-400">(facultatif)</span>
+                  </legend>
+                  <div class="grid grid-cols-2 gap-1 sm:grid-cols-3">
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="randonnée"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Randonnée</span>
+                    </label>
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="gastronomie"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Gastronomie</span>
+                    </label>
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="plongée"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Plongée</span>
+                    </label>
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="photographie"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Photographie</span>
+                    </label>
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="histoire"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Histoire</span>
+                    </label>
+                    <label
+                      class="flex cursor-pointer items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    >
+                      <input
+                        type="checkbox"
+                        name="interets"
+                        value="bien-être"
+                        class="size-4 rounded accent-brand-700 dark:accent-brand-400"
+                      />
+                      <span class="text-slate-700 dark:text-slate-300">Bien-être</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div data-field>
+                  <label for="message" class="field-label"
+                    >Votre projet
+                    <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    minlength="20"
+                    aria-describedby="message-error message-hint"
+                    class="field resize-y"
+                    placeholder="Rythme souhaité, occasion particulière, contraintes…"
+                  ></textarea>
+                  <p id="message-hint" class="field-hint">20 caractères minimum.</p>
+                  <p
+                    id="message-error"
+                    data-error
+                    class="field-error hidden"
+                    aria-live="polite"
+                  ></p>
+                </div>
+              </fieldset>
+
+              <div data-field>
+                <label class="group flex cursor-pointer items-start gap-3">
+                  <input
+                    type="checkbox"
+                    name="consentement"
+                    required
+                    class="peer sr-only"
+                    aria-describedby="consentement-error"
+                    data-msg-required="Vous devez accepter pour envoyer votre demande."
+                  />
+                  <span
+                    class="mt-0.5 grid size-6 shrink-0 place-items-center rounded-md border-2 border-slate-400 text-transparent transition-colors group-hover:border-brand-600 peer-checked:border-brand-700 peer-checked:bg-brand-700 peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sun-400 peer-aria-[invalid=true]:border-red-600 dark:border-slate-500 dark:peer-checked:border-brand-400 dark:peer-checked:bg-brand-400 dark:peer-checked:text-ink dark:peer-aria-[invalid=true]:border-red-400"
+                  >
+                    <svg
+                      class="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m5 12 5 5L20 7" />
+                    </svg>
+                  </span>
+                  <span class="text-sm text-slate-700 dark:text-slate-300"
+                    >J’accepte que mes données soient utilisées pour traiter ma demande de devis.
+                    <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></span
+                  >
+                </label>
+                <p
+                  id="consentement-error"
+                  data-error
+                  class="field-error hidden"
+                  aria-live="polite"
+                ></p>
+              </div>
+
+              <div
+                class="flex flex-col-reverse gap-3 border-t border-slate-200 pt-8 sm:flex-row sm:justify-end dark:border-slate-800"
+              >
+                <button type="reset" class="btn btn-ghost">Effacer</button>
+                <button type="submit" class="btn btn-primary">
+                  Envoyer ma demande
+                  <svg
+                    class="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink text-slate-300 dark:border-t dark:border-slate-800 dark:bg-slate-950">
+      <div class="container-page grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+        <div>
+          <p class="flex items-center gap-2">
+            <span class="grid size-9 place-items-center rounded-xl bg-brand-400 text-ink"
+              ><svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="m15.5 8.5-2 5-5 2 2-5z" /></svg
+            ></span>
+            <span class="font-display text-xl font-bold text-white">Nomade</span>
+          </p>
+          <p class="mt-4 max-w-xs leading-relaxed text-slate-400">
+            Agence de voyages sur mesure depuis 2012. Des séjours responsables, pensés avec vous,
+            partout dans le monde.
+          </p>
+          <ul class="mt-6 flex gap-3">
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur Instagram</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M17.5 6.5h.01" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur YouTube</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4" />
+                  <path d="m10 9 5 3-5 3z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="grid size-10 place-items-center rounded-full border border-slate-700 text-slate-300 transition hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400 motion-reduce:transition-none"
+              >
+                <span class="sr-only">Nomade sur LinkedIn</span>
+                <svg
+                  class="size-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M8 10v7M8 7h.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <nav aria-label="Liens du pied de page">
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Navigation</h2>
+          <ul class="mt-4 space-y-3">
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="index.html"
+                >Accueil</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="destinations.html"
+                >Destinations</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="a-propos.html"
+                >À propos</a
+              >
+            </li>
+            <li>
+              <a
+                class="rounded text-slate-300 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+                href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Agence</h2>
+          <address class="mt-4 space-y-3 not-italic">
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" /></svg
+              ><span>12 quai des Voyageurs<br />33000 Bordeaux</span>
+            </p>
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+                /></svg
+              ><a
+                class="rounded hover:text-white focus-visible:outline-2 focus-visible:outline-sun-400"
+                href="tel:+33500000000"
+                >05 00 00 00 00</a
+              >
+            </p>
+            <p class="flex gap-3">
+              <svg
+                class="mt-0.5 size-5 shrink-0 text-brand-300"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" /></svg
+              ><a
+                class="rounded break-all hover:text-white focus-visible:outline-2 focus-visible:outline-sun-400"
+                href="mailto:bonjour@nomade.example"
+                >bonjour@nomade.example</a
+              >
+            </p>
+          </address>
+        </div>
+
+        <div>
+          <h2 class="text-sm font-semibold tracking-widest text-white uppercase">Affichage</h2>
+          <p class="mt-4 text-sm text-slate-400">
+            Le thème suit votre système, sauf si vous en choisissez un avec le bouton du menu.
+          </p>
+          <button
+            type="button"
+            data-theme-system
+            class="mt-4 inline-flex items-center gap-2 rounded-full border border-slate-700 px-4 py-2 text-sm font-medium text-slate-200 transition-colors hover:border-brand-400 hover:text-brand-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sun-400"
+          >
+            <svg
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <path d="M8 20h8m-4-4v4" />
+            </svg>
+            Suivre le système
+          </button>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800">
+        <div
+          class="container-page flex flex-col gap-2 py-6 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p>&copy; <span data-year>2026</span> Nomade — Template Tailwind CSS v4.</p>
+          <p>Projet réalisé par N. Chantin, Y. El Seddik et D. Ouazib.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="#"
+      class="fixed right-6 bottom-6 z-40 grid size-12 place-items-center rounded-full bg-sun-500 text-ink shadow-xl shadow-sun-500/30 transition hover:-translate-y-1 hover:bg-sun-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-brand-600 active:scale-90 motion-reduce:transition-none"
+    >
+      <span class="sr-only">Retour en haut de page</span>
+      <svg
+        class="size-5"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5m-6 6 6-6 6 6" />
+      </svg>
+    </a>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/form.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "nomade-template-tailwind",
+  "version": "1.0.0",
+  "description": "Nomade : template générique de site vitrine (agence de voyages) réalisé avec Tailwind CSS v4.",
+  "private": true,
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./assets/styles/main.css -o ./dist/style.css --watch",
+    "build": "npx @tailwindcss/cli -i ./assets/styles/main.css -o ./dist/style.css --minify",
+    "serve": "npx serve .",
+    "format": "npx prettier --write .",
+    "format:check": "npx prettier --check ."
+  },
+  "author": "Noah Chantin, Youcef El Seddik, Djamel Ouazib",
+  "license": "MIT",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.0",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "serve": "^14.2.6"
+  }
+}

@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Nomade — feuille de style source Tailwind CSS v4
+   Compilée vers dist/style.css avec `npm run dev` (ou `npm run build`).
+   ========================================================================== */
+
+@import "tailwindcss";
+
+/* Les fichiers HTML et JS sont détectés automatiquement à la racine ;
+   on déclare explicitement le dossier JS (classes ajoutées par script). */
+@source "../js";
+
+/* Dark mode manuel : la variante dark: s'active quand <html> porte .dark
+   (choix mémorisé dans localStorage, sinon préférence système). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* --------------------------------------------------------------------------
+   Design tokens du projet (chapitre 9 — Personnalisation)
+   -------------------------------------------------------------------------- */
+@theme {
+  /* Couleur de marque : un bleu lagon */
+  --color-brand-50: #effefb;
+  --color-brand-100: #c7fff4;
+  --color-brand-200: #90ffe9;
+  --color-brand-300: #51f7dc;
+  --color-brand-400: #1de4c9;
+  --color-brand-500: #04c8b0;
+  --color-brand-600: #00a191;
+  --color-brand-700: #057c71;
+  --color-brand-800: #0a635b;
+  --color-brand-900: #0d524c;
+  --color-brand-950: #003330;
+
+  /* Couleur d'accent : un orange coucher de soleil */
+  --color-sun-50: #fff7ed;
+  --color-sun-100: #ffedd5;
+  --color-sun-300: #fdba74;
+  --color-sun-400: #fb923c;
+  --color-sun-500: #f97316;
+  --color-sun-600: #ea580c;
+  --color-sun-700: #c2410c;
+
+  /* Surfaces nommées « métier » */
+  --color-ink: #0b1220;
+  --color-surface: #ffffff;
+  --color-background: #f8fafc;
+
+  /* Typographie (polices système : aucun chargement externe) */
+  --font-display: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Effets */
+  --radius-card: 1.5rem;
+  --shadow-card: 0 20px 45px -20px rgb(15 23 42 / 0.25);
+  --shadow-card-hover: 0 30px 60px -25px rgb(15 23 42 / 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   Styles de base des balises (@layer base)
+   -------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    @variant motion-reduce {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-background font-body text-slate-700 antialiased;
+    @variant dark {
+      @apply bg-ink text-slate-300;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-balance text-slate-900;
+    letter-spacing: -0.02em;
+    @variant dark {
+      @apply text-white;
+    }
+  }
+
+  /* Ancre de section : laisse la place au header sticky */
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Composants réutilisables (@layer components + @apply)
+   Uniquement pour les motifs réellement répétés sur toutes les pages.
+   -------------------------------------------------------------------------- */
+@layer components {
+  /* Boutons ------------------------------------------------------------- */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200 ease-out select-none;
+    @apply focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-sun-400;
+    @apply active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 disabled:active:scale-100;
+    @apply motion-reduce:transition-none motion-reduce:active:scale-100;
+  }
+
+  .btn-primary {
+    @apply bg-brand-700 text-white shadow-lg shadow-brand-700/25 hover:-translate-y-0.5 hover:bg-brand-800 motion-reduce:hover:translate-y-0;
+    @variant dark {
+      @apply bg-brand-400 text-ink shadow-brand-400/20 hover:bg-brand-300;
+    }
+  }
+
+  .btn-accent {
+    @apply bg-sun-500 text-ink hover:-translate-y-0.5 hover:bg-sun-400 motion-reduce:hover:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply border border-slate-300 bg-white text-slate-900 hover:border-brand-600 hover:text-brand-700;
+    @variant dark {
+      @apply border-slate-700 bg-slate-900 text-white hover:border-brand-400 hover:text-brand-300;
+    }
+  }
+
+  .btn-ghost {
+    @apply text-slate-700 hover:bg-slate-100 hover:text-slate-900;
+    @variant dark {
+      @apply text-slate-300 hover:bg-slate-800 hover:text-white;
+    }
+  }
+
+  /* Liens de navigation -------------------------------------------------- */
+  .nav-link {
+    @apply relative rounded-md px-1 py-2 text-sm font-medium text-slate-600 transition-colors hover:text-brand-700;
+    @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sun-400;
+    /* soulignement animé avec ::after */
+    @apply after:absolute after:inset-x-1 after:bottom-0.5 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-brand-600 after:transition-transform after:content-[''] hover:after:scale-x-100;
+    @apply aria-[current=page]:text-brand-700 aria-[current=page]:after:scale-x-100;
+    @variant dark {
+      @apply text-slate-300 after:bg-brand-400 hover:text-brand-300 aria-[current=page]:text-brand-300;
+    }
+  }
+
+  /* Cartes --------------------------------------------------------------- */
+  .card {
+    @apply overflow-hidden rounded-(--radius-card) border border-slate-200 bg-surface shadow-card;
+    @variant dark {
+      @apply border-slate-800 bg-slate-900;
+    }
+  }
+
+  .card-interactive {
+    @apply transition duration-300 hover:-translate-y-1 hover:shadow-card-hover;
+    @apply has-[a:focus-visible]:outline-3 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-sun-400;
+    @apply motion-reduce:transition-none motion-reduce:hover:translate-y-0;
+  }
+
+  /* Badges --------------------------------------------------------------- */
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .badge-brand {
+    @apply bg-brand-100 text-brand-900;
+    @variant dark {
+      @apply bg-brand-900 text-brand-100;
+    }
+  }
+
+  .badge-sun {
+    @apply bg-sun-100 text-sun-700;
+    @variant dark {
+      @apply bg-sun-700 text-white;
+    }
+  }
+
+  .badge-neutral {
+    @apply bg-slate-100 text-slate-700;
+    @variant dark {
+      @apply bg-slate-800 text-slate-300;
+    }
+  }
+
+  /* Titres de section ---------------------------------------------------- */
+  .eyebrow {
+    @apply text-sm font-semibold tracking-widest text-brand-700 uppercase;
+    @variant dark {
+      @apply text-brand-300;
+    }
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl font-bold tracking-tight sm:text-4xl;
+  }
+
+  .section-lead {
+    @apply mt-4 max-w-2xl text-lg leading-relaxed text-slate-600;
+    @variant dark {
+      @apply text-slate-400;
+    }
+  }
+
+  /* Formulaires ---------------------------------------------------------- */
+  .field-label {
+    @apply mb-2 block text-sm font-semibold text-slate-800;
+    @variant dark {
+      @apply text-slate-200;
+    }
+  }
+
+  .field {
+    @apply block w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 shadow-sm transition-colors placeholder:text-slate-400;
+    @apply hover:border-slate-400 focus:border-brand-600 focus:ring-4 focus:ring-brand-600/20 focus:outline-none;
+    @variant dark {
+      @apply border-slate-700 bg-slate-950 text-white placeholder:text-slate-500 hover:border-slate-500 focus:border-brand-400 focus:ring-brand-400/20;
+    }
+  }
+
+  .field-hint {
+    @apply mt-2 text-sm text-slate-500;
+    @variant dark {
+      @apply text-slate-400;
+    }
+  }
+
+  .field-error {
+    @apply mt-2 text-sm font-medium text-red-700;
+    @variant dark {
+      @apply text-red-300;
+    }
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Utilitaires maison (@utility)
+   -------------------------------------------------------------------------- */
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+@utility section-y {
+  padding-block: clamp(4rem, 8vw, 7rem);
+}
+
+@utility grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}

@@ -1,0 +1,11 @@
+# Dépendances npm (réinstallées avec `npm install`)
+node_modules/
+
+# CSS généré par Tailwind (regénéré avec `npm run dev` ou `npm run build`)
+dist/
+
+# Fichiers système et journaux
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

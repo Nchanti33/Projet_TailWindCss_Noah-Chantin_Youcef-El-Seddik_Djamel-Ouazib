@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04c8b0"/><stop offset="1" stop-color="#0a635b"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <circle cx="400" cy="400" r="330" fill="url(#g)"/>
+  <path fill="#0d524c" opacity="0.6" d="M160 330 Q230 250 330 290 T470 280 Q520 330 480 390 T360 430 Q260 470 200 420 T160 330Z"/>
+  <path fill="#0d524c" opacity="0.6" d="M480 470 Q560 440 620 500 T560 610 Q500 620 470 560Z"/>
+  <ellipse cx="400" cy="400" rx="380" ry="120" fill="none" stroke="#f8fafc" stroke-width="3" stroke-dasharray="10 14" opacity="0.7" transform="rotate(-18 400 400)"/>
+  <g transform="translate(640 230) rotate(25)">
+    <path fill="#f8fafc" d="M-50 0 L40 -8 Q60 0 40 8 Z M-5 -5 L-25 -45 L-12 -45 L20 -5Z M-5 5 L-25 45 L-12 45 L20 5Z M-45 -3 L-58 -22 L-50 -22 L-35 -3Z M-45 3 L-58 22 L-50 22 L-35 3Z"/>
+  </g>
+  <circle cx="180" cy="170" r="70" fill="url(#s)"/>
+</svg>
