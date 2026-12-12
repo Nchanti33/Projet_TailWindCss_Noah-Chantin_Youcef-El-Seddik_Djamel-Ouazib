@@ -27,11 +27,8 @@ npm run dev          # terminal 1 : génère dist/style.css et surveille les mod
 npm run serve        # terminal 2 : serveur local, puis ouvrir http://localhost:3000
 ```
 
-Le dossier `dist/` (CSS généré) et `node_modules/` ne sont pas versionnés (voir `.gitignore`).
-Après un `git clone`, lancez `npm install` puis `npm run build` (ou `npm run dev`) avant d'ouvrir les pages.
-
-L'archive `.zip` du rendu contient en revanche `dist/style.css` déjà compilé.
-Dans ce cas, vous pouvez ouvrir `index.html` directement dans un navigateur, sans rien installer.
+Le dossier `dist/` (CSS généré) et `node_modules/` ne sont ni versionnés (voir `.gitignore`) ni inclus dans l'archive `.zip`.
+Lancez donc toujours `npm install` puis `npm run build` (ou `npm run dev`) avant d'ouvrir les pages, sinon elles s'affichent sans style.
 
 | Script                 | Rôle                                                       |
 | ---------------------- | ---------------------------------------------------------- |
